@@ -25,3 +25,11 @@ window.addEventListener("scroll", () => {
     }
   });
 });
+
+const viewBtn = document.getElementById("viewProjects");
+
+viewBtn.addEventListener("click", () => {
+  document.getElementById("projects").scrollIntoView({
+    behavior: "smooth"
+  });
+});
